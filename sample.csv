@@ -1,0 +1,4 @@
+property_id,address,purchase_price,annual_rent,vacancy_rate,maintenance_rate,management_fee_rate,insurance_and_council_pa,strata_pa,other_fixed_pa,loan_amount,current_interest_rate,stress_buffer_bps
+AUS-001,12 Sample St, Parramatta NSW,780000,36400,0.02,0.07,0.06,3200,0,600,624000,0.065,300
+AUS-002,8 Demo Ave, Southport QLD,620000,28600,0.04,0.08,0.07,2800,2200,500,496000,0.069,300
+AUS-003,3 Bay Rd, St Kilda VIC,690000,31200,0.035,0.07,0.06,3000,1800,600,552000,0.067,300
